@@ -1,167 +1,54 @@
 {
- "Museum of Tulsa History B": [],
- "Guthrie Green B": [
+ "Museum of Tulsa History C": [
   {
-   "title": "Property taxes by county.webp",
-   "width": 1919,
-   "height": 1291,
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "artist": "Wikideas1",
-   "desc": "Median property tax paid by county",
-   "page": "https://commons.wikimedia.org/wiki/File:Property_taxes_by_county.webp",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Property_taxes_by_county.webp/500px-Property_taxes_by_county.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Sales tax by county.webp",
-   "width": 2808,
-   "height": 1771,
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "artist": "Wikideas1",
-   "desc": "Sales tax by county",
-   "page": "https://commons.wikimedia.org/wiki/File:Sales_tax_by_county.webp",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Sales_tax_by_county.webp/500px-Sales_tax_by_county.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Overdose death rates in the United States.png",
-   "width": 25977,
-   "height": 14214,
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "artist": "Wikideas1",
-   "desc": "Overdose death rates in the United States by County in 2021",
-   "page": "https://commons.wikimedia.org/wiki/File:Overdose_death_rates_in_the_United_States.png",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Overdose_death_rates_in_the_United_States.png/500px-Overdose_death_rates_in_the_United_States.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "SNAP recipients by County.png",
-   "width": 24113,
-   "height": 13191,
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "artist": "Wikideas1",
-   "desc": "SNAP recipients by County. Some County data is missing and is blank and the background gray.",
-   "page": "https://commons.wikimedia.org/wiki/File:SNAP_recipients_by_County.png",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/SNAP_recipients_by_County.png/500px-SNAP_recipients_by_County.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  }
- ],
- "Amelia's Wood Fired Cuisine B": [],
- "Valkyrie B": [
-  {
-   "title": "TwoMainPlazaTulsa.jpg",
-   "width": 2188,
-   "height": 1492,
+   "title": "MapleRidgeHistoricDistrictMadisonAveRoundabout.JPG",
+   "width": 6196,
+   "height": 1482,
    "license": "CC BY-SA 3.0",
-   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "artist": "David Stapleton (Dsmdgold)",
-   "desc": "Two Main Plaza, Tulsa Oklahoma",
-   "page": "https://commons.wikimedia.org/wiki/File:TwoMainPlazaTulsa.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/TwoMainPlazaTulsa.jpg/500px-TwoMainPlazaTulsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "artist": "Melodibit",
+   "desc": "Maple Ridge Historic Residential District, Roughly bounded by Hazel Boulevard, S. Peoria Ave., 14th St., and Railroad Tulsa",
+   "page": "https://commons.wikimedia.org/wiki/File:MapleRidgeHistoricDistrictMadisonAveRoundabout.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/MapleRidgeHistoricDistrictMadisonAveRoundabout.JPG/500px-MapleRidgeHistoricDistrictMadisonAveRoundabout.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "Guthrie Green C": [],
+ "Amelia's Wood Fired Cuisine C": [
   {
-   "title": "TwoMainPlazaTulsaTerraCotta.jpg",
-   "width": 2880,
-   "height": 1584,
+   "title": "BradyDistrictBradyAndMainTulsaOK.JPG",
+   "width": 4274,
+   "height": 1397,
    "license": "CC BY-SA 3.0",
-   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "artist": "David Stapleton (Dsmdgold)",
-   "desc": "Terra Cotta decoration on Two Main Plaza, Tulsa, Oklahoma",
-   "page": "https://commons.wikimedia.org/wiki/File:TwoMainPlazaTulsaTerraCotta.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/TwoMainPlazaTulsaTerraCotta.jpg/500px-TwoMainPlazaTulsaTerraCotta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "artist": "Melodibit",
+   "desc": "Brady Historic District, Roughly along E/W Cameron and E/W Archer, from N. Boulder to N. Detroit Tulsa",
+   "page": "https://commons.wikimedia.org/wiki/File:BradyDistrictBradyAndMainTulsaOK.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/BradyDistrictBradyAndMainTulsaOK.JPG/500px-BradyDistrictBradyAndMainTulsaOK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "Tribune Building.jpg",
+   "width": 1600,
+   "height": 1067,
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "artist": "W. R. Oswald",
+   "desc": "Tribune Building",
+   "page": "https://commons.wikimedia.org/wiki/File:Tribune_Building.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tribune_Building.jpg/500px-Tribune_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  ],
- "Blue Rose Cafe B": [
+ "Valkyrie C": [
   {
-   "title": "Tulsa River Parks Fountains.jpg",
-   "width": 3072,
-   "height": 2304,
-   "license": "Public domain",
-   "licenseUrl": "",
-   "artist": "Brandon Dewey",
-   "desc": "Tulsa River Parks Fountain at Night",
-   "page": "https://commons.wikimedia.org/wiki/File:Tulsa_River_Parks_Fountains.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Tulsa_River_Parks_Fountains.jpg/500px-Tulsa_River_Parks_Fountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "River Parks, Tulsa 9 10 21 (51443149526).jpg",
-   "width": 5000,
-   "height": 4000,
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "artist": "Sharon Mollerus",
-   "desc": "River Parks, Tulsa 9/10/21",
-   "page": "https://commons.wikimedia.org/wiki/File:River_Parks,_Tulsa_9_10_21_(51443149526).jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/River_Parks%2C_Tulsa_9_10_21_%2851443149526%29.jpg/500px-River_Parks%2C_Tulsa_9_10_21_%2851443149526%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Downtown Tulsa At Night From Chandler Park.jpg",
-   "width": 2400,
-   "height": 526,
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "artist": "Jordan Michael Winn",
-   "desc": "Nighttime view of downtown Tulsa from Chandler Park on the west side of the Arkansas River.",
-   "page": "https://commons.wikimedia.org/wiki/File:Downtown_Tulsa_At_Night_From_Chandler_Park.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Downtown_Tulsa_At_Night_From_Chandler_Park.jpg/500px-Downtown_Tulsa_At_Night_From_Chandler_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Tulsa terrain.jpg",
-   "width": 2500,
-   "height": 2500,
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "artist": "Metropolcarte",
-   "desc": "Map of Tulsa, Oklahoma.\nScale: 1 pixel equals 80.8 m at the latitude of Tulsa (36.15° N).\nProjection: WGS 84 / Pseudo Mercator, EPSG: 3857. Extent (xmin, ymin, xmax, ymax): -10800950.551 4201170.125 -",
-   "page": "https://commons.wikimedia.org/wiki/File:Tulsa_terrain.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tulsa_terrain.jpg/500px-Tulsa_terrain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "title": "BradyDistrictBradyAndMainTulsaOK.JPG",
+   "width": 4274,
+   "height": 1397,
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "artist": "Melodibit",
+   "desc": "Brady Historic District, Roughly along E/W Cameron and E/W Archer, from N. Boulder to N. Detroit Tulsa",
+   "page": "https://commons.wikimedia.org/wiki/File:BradyDistrictBradyAndMainTulsaOK.JPG",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/BradyDistrictBradyAndMainTulsaOK.JPG/500px-BradyDistrictBradyAndMainTulsaOK.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  ],
- "Mexicali Border Cafe B": [
-  {
-   "title": "Woody Guthrie Center movie.jpg",
-   "width": 4032,
-   "height": 3024,
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "artist": "sporst",
-   "desc": "An approximately 15-minute-long introductory film about Woody Guthrie keeps showing in a theatre room near the entrance of the Woody Guthrie Center in Tulsa, Oklahoma.",
-   "page": "https://commons.wikimedia.org/wiki/File:Woody_Guthrie_Center_movie.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Woody_Guthrie_Center_movie.jpg/500px-Woody_Guthrie_Center_movie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Woody Guthrie Center Archives storage facilities.jpg",
-   "width": 4032,
-   "height": 3024,
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "artist": "Jonathan Schilling",
-   "desc": "Storage facilities at the Woody Guthrie Center Archives in Tulsa, Oklahoma.",
-   "page": "https://commons.wikimedia.org/wiki/File:Woody_Guthrie_Center_Archives_storage_facilities.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Woody_Guthrie_Center_Archives_storage_facilities.jpg/500px-Woody_Guthrie_Center_Archives_storage_facilities.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Woody Guthrie Center Archives researchers at work.jpg",
-   "width": 4032,
-   "height": 3024,
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "artist": "Jonathan Schilling",
-   "desc": "Researchers at work in the Woody Guthrie Center Archives in Tulsa, Oklahoma.  The inscription on the door describes the requirements to be able to access the archives.",
-   "page": "https://commons.wikimedia.org/wiki/File:Woody_Guthrie_Center_Archives_researchers_at_work.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Woody_Guthrie_Center_Archives_researchers_at_work.jpg/500px-Woody_Guthrie_Center_Archives_researchers_at_work.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Woody Guthrie Center Tulsa OK20220414 150921835.jpg",
-   "width": 4032,
-   "height": 3024,
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "artist": "bobistraveling",
-   "desc": "Woody Guthrie Center Tulsa OK",
-   "page": "https://commons.wikimedia.org/wiki/File:Woody_Guthrie_Center_Tulsa_OK20220414_150921835.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Woody_Guthrie_Center_Tulsa_OK20220414_150921835.jpg/500px-Woody_Guthrie_Center_Tulsa_OK20220414_150921835.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  }
- ],
- "The Chalkboard Kitchen + Bar B": []
+ "The Chalkboard Kitchen + Bar C": []
 }

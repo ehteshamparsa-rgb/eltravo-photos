@@ -1,85 +1,96 @@
 {
- "Waterfront Park B": [],
- "Burlington Farmers Market B": [],
- "Great Harvest Bakery + Café B": [
+ "Burlington Farmers Market C": [
   {
-   "title": "BicycleLaneSignage SBTV 20150205.jpg",
-   "width": 4896,
-   "height": 3672,
+   "title": "Artist Farmers Market every Saturday (48709655506).jpg",
+   "width": 2048,
+   "height": 1536,
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "artist": "dvs from Vermont, USA",
+   "desc": "Artist/Farmers Market every Saturday",
+   "page": "https://commons.wikimedia.org/wiki/File:Artist_Farmers_Market_every_Saturday_(48709655506).jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Artist_Farmers_Market_every_Saturday_%2848709655506%29.jpg/500px-Artist_Farmers_Market_every_Saturday_%2848709655506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "One-man band percussion downtown Montpelier VT October 2017.jpg",
+   "width": 2560,
+   "height": 1536,
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "artist": "Niranjan Arminius",
-   "desc": "Signed \"Conventional bicycle lane\" and signage (MUTCD Regulatory Signs R3-17, R9-3C; Warning Signs for Bicycle Facilities W11-1; and Supplemental Warning Plaques W16-1P) with snow-covered road surface",
-   "page": "https://commons.wikimedia.org/wiki/File:BicycleLaneSignage_SBTV_20150205.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/BicycleLaneSignage_SBTV_20150205.jpg/500px-BicycleLaneSignage_SBTV_20150205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Storm felled tree -a.jpg",
-   "width": 2304,
-   "height": 1728,
-   "license": "Public domain",
-   "licenseUrl": "",
-   "artist": "Unknown authorUnknown author",
-   "desc": "",
-   "page": "https://commons.wikimedia.org/wiki/File:Storm_felled_tree_-a.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Storm_felled_tree_-a.jpg/500px-Storm_felled_tree_-a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Storm felled tree -e.jpg",
-   "width": 2304,
-   "height": 1728,
-   "license": "Public domain",
-   "licenseUrl": "",
-   "artist": "Unknown authorUnknown author",
-   "desc": "",
-   "page": "https://commons.wikimedia.org/wiki/File:Storm_felled_tree_-e.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Storm_felled_tree_-e.jpg/500px-Storm_felled_tree_-e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Storm felled tree -d.jpg",
-   "width": 2816,
-   "height": 2112,
-   "license": "Public domain",
-   "licenseUrl": "",
-   "artist": "Unknown authorUnknown author",
-   "desc": "",
-   "page": "https://commons.wikimedia.org/wiki/File:Storm_felled_tree_-d.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Storm_felled_tree_-d.jpg/500px-Storm_felled_tree_-d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "artist": "Artaxerxes",
+   "desc": "One-man band rhythm section next to farmer's market in downtown Montpelier, Vermont.",
+   "page": "https://commons.wikimedia.org/wiki/File:One-man_band_percussion_downtown_Montpelier_VT_October_2017.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/One-man_band_percussion_downtown_Montpelier_VT_October_2017.jpg/500px-One-man_band_percussion_downtown_Montpelier_VT_October_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  ],
- "Shelburne Farms B": [
+ "Great Harvest Bakery + Café C": [
   {
-   "title": "Breeding Barn Site Plan - Shelburne Farms, Breeding Barn, 1611 Harbor Road, Shelburne, Chittenden County, VT HABS VT-128-A (sheet 2 of 16).tif",
-   "width": 13608,
-   "height": 9578,
-   "license": "Public domain",
-   "licenseUrl": "",
-   "artist": "",
-   "desc": "Olmsted, Frederick Law, landscape architect; Robertson, Robert Henderson, architect; Mason, Anne, transmitter; University of Vermont; College of Architecture at Texas Tech University; Porter, Douglas,",
-   "page": "https://commons.wikimedia.org/wiki/File:Breeding_Barn_Site_Plan_-_Shelburne_Farms,_Breeding_Barn,_1611_Harbor_Road,_Shelburne,_Chittenden_County,_VT_HABS_VT-128-A_(sheet_2_of_16).tif",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Breeding_Barn_Site_Plan_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_2_of_16%29.tif/lossy-page1-500px-Breeding_Barn_Site_Plan_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_2_of_16%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "title": "Burlington, WI N Pine St.jpg",
+   "width": 6000,
+   "height": 4000,
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "artist": "TCP04",
+   "desc": "North Pine Street in Burlington, Wisconsin. July 2026",
+   "page": "https://commons.wikimedia.org/wiki/File:Burlington,_WI_N_Pine_St.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Burlington%2C_WI_N_Pine_St.jpg/500px-Burlington%2C_WI_N_Pine_St.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "title": "Breeding Barn Site Plan - Shelburne Farms, Breeding Barn, 1611 Harbor Road, Shelburne, Chittenden County, VT HABS VT-128-A (sheet 2 of 16).png",
-   "width": 13608,
-   "height": 9578,
-   "license": "Public domain",
-   "licenseUrl": "",
-   "artist": "",
-   "desc": "Olmsted, Frederick Law, landscape architect; Robertson, Robert Henderson, architect; Mason, Anne, transmitter; University of Vermont; College of Architecture at Texas Tech University; Porter, Douglas,",
-   "page": "https://commons.wikimedia.org/wiki/File:Breeding_Barn_Site_Plan_-_Shelburne_Farms,_Breeding_Barn,_1611_Harbor_Road,_Shelburne,_Chittenden_County,_VT_HABS_VT-128-A_(sheet_2_of_16).png",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Breeding_Barn_Site_Plan_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_2_of_16%29.png/500px-Breeding_Barn_Site_Plan_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_2_of_16%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "title": "135 College Street Burlington Vermont.jpg",
+   "width": 2588,
+   "height": 2106,
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Beyond My Ken",
+   "desc": "135 College Street, the Paul, Frank &amp; Collins Building, between Pine and St. Paul Streets in Burlington, Vermont was built in 1899 in the Renaissance Revival style as the office of Dr. W. H. Engle",
+   "page": "https://commons.wikimedia.org/wiki/File:135_College_Street_Burlington_Vermont.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/135_College_Street_Burlington_Vermont.jpg/500px-135_College_Street_Burlington_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "title": "Truss Connection Details - Shelburne Farms, Breeding Barn, 1611 Harbor Road, Shelburne, Chittenden County, VT HABS VT-128-A (sheet 15 of 16).tif",
-   "width": 13608,
-   "height": 9589,
+   "title": "87-89 College Street Burlington Vermont.jpg",
+   "width": 2742,
+   "height": 2390,
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Beyond My Ken",
+   "desc": "87-89 College Street between S. Champlain Street and Pine Streets in Burlington, Vermont",
+   "page": "https://commons.wikimedia.org/wiki/File:87-89_College_Street_Burlington_Vermont.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/87-89_College_Street_Burlington_Vermont.jpg/500px-87-89_College_Street_Burlington_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "2018-05-22 17 37 06 View west along New Jersey State Route 38 just west of Burlington County Route 612 (Pine Street-Eayrestown Road) in Lumberton Township, Burlington County, New Jersey.jpg",
+   "width": 4032,
+   "height": 3024,
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "artist": "Famartin",
+   "desc": "View west along New Jersey State Route 38 just west of Burlington County Route 612 (Pine Street/Eayrestown Road) in Lumberton Township, Burlington County, New Jersey",
+   "page": "https://commons.wikimedia.org/wiki/File:2018-05-22_17_37_06_View_west_along_New_Jersey_State_Route_38_just_west_of_Burlington_County_Route_612_(Pine_Street-Eayrestown_Road)_in_Lumberton_Township,_Burlington_County,_New_Jersey.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2018-05-22_17_37_06_View_west_along_New_Jersey_State_Route_38_just_west_of_Burlington_County_Route_612_%28Pine_Street-Eayrestown_Road%29_in_Lumberton_Township%2C_Burlington_County%2C_New_Jersey.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "Shelburne Farms C": [
+  {
+   "title": "First Floor Plan - Shelburne Farms, Breeding Barn, 1611 Harbor Road, Shelburne, Chittenden County, VT HABS VT-128-A (sheet 3 of 16).tif",
+   "width": 14397,
+   "height": 10008,
    "license": "Public domain",
    "licenseUrl": "",
    "artist": "",
    "desc": "Olmsted, Frederick Law, landscape architect; Robertson, Robert Henderson, architect; Mason, Anne, transmitter; University of Vermont; College of Architecture at Texas Tech University; Porter, Douglas,",
-   "page": "https://commons.wikimedia.org/wiki/File:Truss_Connection_Details_-_Shelburne_Farms,_Breeding_Barn,_1611_Harbor_Road,_Shelburne,_Chittenden_County,_VT_HABS_VT-128-A_(sheet_15_of_16).tif",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Truss_Connection_Details_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_15_of_16%29.tif/lossy-page1-500px-Truss_Connection_Details_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_15_of_16%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "page": "https://commons.wikimedia.org/wiki/File:First_Floor_Plan_-_Shelburne_Farms,_Breeding_Barn,_1611_Harbor_Road,_Shelburne,_Chittenden_County,_VT_HABS_VT-128-A_(sheet_3_of_16).tif",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/First_Floor_Plan_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_3_of_16%29.tif/lossy-page1-500px-First_Floor_Plan_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_3_of_16%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "North Elevation and Detail - Shelburne Farms, Breeding Barn, 1611 Harbor Road, Shelburne, Chittenden County, VT HABS VT-128-A (sheet 7 of 16).tif",
+   "width": 14388,
+   "height": 10008,
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "",
+   "desc": "Olmsted, Frederick Law, landscape architect; Robertson, Robert Henderson, architect; Mason, Anne, transmitter; University of Vermont; College of Architecture at Texas Tech University; Porter, Douglas,",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Elevation_and_Detail_-_Shelburne_Farms,_Breeding_Barn,_1611_Harbor_Road,_Shelburne,_Chittenden_County,_VT_HABS_VT-128-A_(sheet_7_of_16).tif",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/North_Elevation_and_Detail_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_7_of_16%29.tif/lossy-page1-500px-North_Elevation_and_Detail_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_7_of_16%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
    "title": "Second Floor Plan - Shelburne Farms, Breeding Barn, 1611 Harbor Road, Shelburne, Chittenden County, VT HABS VT-128-A (sheet 4 of 16).tif",
@@ -91,145 +102,63 @@
    "desc": "Olmsted, Frederick Law, landscape architect; Robertson, Robert Henderson, architect; Mason, Anne, transmitter; University of Vermont; College of Architecture at Texas Tech University; Porter, Douglas,",
    "page": "https://commons.wikimedia.org/wiki/File:Second_Floor_Plan_-_Shelburne_Farms,_Breeding_Barn,_1611_Harbor_Road,_Shelburne,_Chittenden_County,_VT_HABS_VT-128-A_(sheet_4_of_16).tif",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Second_Floor_Plan_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_4_of_16%29.tif/lossy-page1-500px-Second_Floor_Plan_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_4_of_16%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "Breeding Barn Site Plan - Shelburne Farms, Breeding Barn, 1611 Harbor Road, Shelburne, Chittenden County, VT HABS VT-128-A (sheet 2 of 16).tif",
+   "width": 13608,
+   "height": 9578,
+   "license": "Public domain",
+   "licenseUrl": "",
+   "artist": "",
+   "desc": "Olmsted, Frederick Law, landscape architect; Robertson, Robert Henderson, architect; Mason, Anne, transmitter; University of Vermont; College of Architecture at Texas Tech University; Porter, Douglas,",
+   "page": "https://commons.wikimedia.org/wiki/File:Breeding_Barn_Site_Plan_-_Shelburne_Farms,_Breeding_Barn,_1611_Harbor_Road,_Shelburne,_Chittenden_County,_VT_HABS_VT-128-A_(sheet_2_of_16).tif",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Breeding_Barn_Site_Plan_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_2_of_16%29.tif/lossy-page1-500px-Breeding_Barn_Site_Plan_-_Shelburne_Farms%2C_Breeding_Barn%2C_1611_Harbor_Road%2C_Shelburne%2C_Chittenden_County%2C_VT_HABS_VT-128-A_%28sheet_2_of_16%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  ],
- "Hen of the Wood B": [
+ "A Single Pebble C": [
   {
-   "title": "Macy's entrance Cherry Street Burlington Vermont.jpg",
-   "width": 3264,
-   "height": 2448,
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "artist": "Beyond My Ken",
-   "desc": "The entrance to the Macy's store on Cherry Street in Burlington, Vermont.",
-   "page": "https://commons.wikimedia.org/wiki/File:Macy%27s_entrance_Cherry_Street_Burlington_Vermont.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Macy%27s_entrance_Cherry_Street_Burlington_Vermont.jpg/500px-Macy%27s_entrance_Cherry_Street_Burlington_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "20-26 Church Street Burlington Vermont.jpg",
-   "width": 2819,
-   "height": 2135,
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "artist": "Beyond My Ken",
-   "desc": "20-26 Church Street, known as \"Bacon's Block\", between Pearl and Cherry Streets in the Church Street Marketplace of downtown Burlington, Vermont, was built in 1874 and was designed ny E C. Ryer of Bur",
-   "page": "https://commons.wikimedia.org/wiki/File:20-26_Church_Street_Burlington_Vermont.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/20-26_Church_Street_Burlington_Vermont.jpg/500px-20-26_Church_Street_Burlington_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Montgomery Ward Building 52-54 Church Street Burlington Vermont top.jpg",
-   "width": 2971,
-   "height": 1436,
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "artist": "Beyond My Ken",
-   "desc": "The former Montgomery Ward Building at 52-54 Church Street between Cherry and Bank Streets in Burlington, Vermont, was completed in 1929 as the 515th Montgomery Ward store in the U.S.  The company con",
-   "page": "https://commons.wikimedia.org/wiki/File:Montgomery_Ward_Building_52-54_Church_Street_Burlington_Vermont_top.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Montgomery_Ward_Building_52-54_Church_Street_Burlington_Vermont_top.jpg/500px-Montgomery_Ward_Building_52-54_Church_Street_Burlington_Vermont_top.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "32 and 32 1-2 Church Street Burlington Vermont.jpg",
-   "width": 2692,
-   "height": 2119,
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "artist": "Beyond My Ken",
-   "desc": "32 Church Street (left), and 32 1/2 Church Street (right) between Pearl and Cherry Streets in the Church Street Marketplace of downtown Burlington, Vermont. 32 Church Street, known as the Warner House",
-   "page": "https://commons.wikimedia.org/wiki/File:32_and_32_1-2_Church_Street_Burlington_Vermont.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/32_and_32_1-2_Church_Street_Burlington_Vermont.jpg/500px-32_and_32_1-2_Church_Street_Burlington_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  }
- ],
- "Radio Bean B": [
-  {
-   "title": "Winooski Avenue and North Street, Burlington, Vermont.jpg",
-   "width": 4032,
-   "height": 3024,
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "artist": "Deansfa",
-   "desc": "Winooski Avenue and North Street, Burlington, Vermont",
-   "page": "https://commons.wikimedia.org/wiki/File:Winooski_Avenue_and_North_Street,_Burlington,_Vermont.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Winooski_Avenue_and_North_Street%2C_Burlington%2C_Vermont.jpg/500px-Winooski_Avenue_and_North_Street%2C_Burlington%2C_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Houses on Winooski Avenue, between Pearl and North Street, Burlington, Vermont.jpg",
-   "width": 4032,
-   "height": 3024,
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "artist": "Deansfa",
-   "desc": "Houses on Winooski Avenue, between Pearl and North Street, Burlington, Vermont",
-   "page": "https://commons.wikimedia.org/wiki/File:Houses_on_Winooski_Avenue,_between_Pearl_and_North_Street,_Burlington,_Vermont.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Houses_on_Winooski_Avenue%2C_between_Pearl_and_North_Street%2C_Burlington%2C_Vermont.jpg/500px-Houses_on_Winooski_Avenue%2C_between_Pearl_and_North_Street%2C_Burlington%2C_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "The Other Place 4 North Winooski Avenue downtown Burlington VT July 2025 02.jpg",
-   "width": 4032,
-   "height": 3024,
+   "title": "Northfield Savings Bank on Church Street in Burlington, Vermont.jpg",
+   "width": 5712,
+   "height": 3502,
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "artist": "Artaxerxes",
-   "desc": "The Other Place at 4 North Winooski Avenue in downtown Burlington, Vermont.",
-   "page": "https://commons.wikimedia.org/wiki/File:The_Other_Place_4_North_Winooski_Avenue_downtown_Burlington_VT_July_2025_02.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_Other_Place_4_North_Winooski_Avenue_downtown_Burlington_VT_July_2025_02.jpg/500px-The_Other_Place_4_North_Winooski_Avenue_downtown_Burlington_VT_July_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "artist": "Harrison Keely",
+   "desc": "Northfield Savings Bank on Church Street in Burlington, Vermont",
+   "page": "https://commons.wikimedia.org/wiki/File:Northfield_Savings_Bank_on_Church_Street_in_Burlington,_Vermont.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Northfield_Savings_Bank_on_Church_Street_in_Burlington%2C_Vermont.jpg/500px-Northfield_Savings_Bank_on_Church_Street_in_Burlington%2C_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "title": "Riverside Avenue in Burlington near Winooski River.jpg",
-   "width": 5049,
-   "height": 3368,
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "artist": "Jason Zhang",
-   "desc": "Automobile light trails on a portion of Riverside Avenue looking southbound. Both U.S. Routes 2 and 7 run on Riverside Avenue. This was taken in Burlington, Vermont near the Winooski River.",
-   "page": "https://commons.wikimedia.org/wiki/File:Riverside_Avenue_in_Burlington_near_Winooski_River.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Riverside_Avenue_in_Burlington_near_Winooski_River.jpg/500px-Riverside_Avenue_in_Burlington_near_Winooski_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  }
- ],
- "Foam Brewers B": [
-  {
-   "title": "Lake Champlain from Burlington, Vermont.jpg",
-   "width": 6000,
-   "height": 4000,
+   "title": "100 Bank Street - Burlington, Vermont.jpg",
+   "width": 4292,
+   "height": 3844,
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "artist": "Farragutful",
-   "desc": "Lake Champlain from Burlington, Vermont. The Adirondack Mountains are in the distance.",
-   "page": "https://commons.wikimedia.org/wiki/File:Lake_Champlain_from_Burlington,_Vermont.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Lake_Champlain_from_Burlington%2C_Vermont.jpg/500px-Lake_Champlain_from_Burlington%2C_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "desc": "100 Bank Street in Downtown Burlington, Vermont.",
+   "page": "https://commons.wikimedia.org/wiki/File:100_Bank_Street_-_Burlington,_Vermont.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/100_Bank_Street_-_Burlington%2C_Vermont.jpg/500px-100_Bank_Street_-_Burlington%2C_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "title": "Hilton Burlington Lake Champlain.jpg",
-   "width": 5145,
-   "height": 3604,
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "artist": "Farragutful",
-   "desc": "Hilton Burlington Lake Champlain in Downtown Burlington, Vermont.",
-   "page": "https://commons.wikimedia.org/wiki/File:Hilton_Burlington_Lake_Champlain.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Hilton_Burlington_Lake_Champlain.jpg/500px-Hilton_Burlington_Lake_Champlain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "title": "Citizens Bank College St Burlington VT 2025-04-14 16-54-54.jpg",
+   "width": 5744,
+   "height": 3232,
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "artist": "G. Edward Johnson",
+   "desc": "Citizen's Bank from the outside. 148 College Street, Burlington, Vermont 05401.",
+   "page": "https://commons.wikimedia.org/wiki/File:Citizens_Bank_College_St_Burlington_VT_2025-04-14_16-54-54.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Citizens_Bank_College_St_Burlington_VT_2025-04-14_16-54-54.jpg/500px-Citizens_Bank_College_St_Burlington_VT_2025-04-14_16-54-54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
-   "title": "60 Lake Street Burlington Vermont.jpg",
-   "width": 2898,
-   "height": 1939,
+   "title": "139 Bank Street Burlington Vermont.jpg",
+   "width": 2971,
+   "height": 2127,
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "artist": "Beyond My Ken",
-   "desc": "60 Lake Street on the corner of College Street in Burlington, Vermont",
-   "page": "https://commons.wikimedia.org/wiki/File:60_Lake_Street_Burlington_Vermont.jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/60_Lake_Street_Burlington_Vermont.jpg/500px-60_Lake_Street_Burlington_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Burlington Bay, Lake Champlain, Vermont (30012082460).jpg",
-   "width": 5745,
-   "height": 3706,
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "artist": "Tony Webster from Minneapolis, Minnesota",
-   "desc": "Lake Champlain's Burlington Bay as seen from North Beach Park in Burlington, Vermont, at sunset.",
-   "page": "https://commons.wikimedia.org/wiki/File:Burlington_Bay,_Lake_Champlain,_Vermont_(30012082460).jpg",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Burlington_Bay%2C_Lake_Champlain%2C_Vermont_%2830012082460%29.jpg/500px-Burlington_Bay%2C_Lake_Champlain%2C_Vermont_%2830012082460%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   "desc": "139 Bank Street at the corner of St. Paul Street in Burlington, Vermont.",
+   "page": "https://commons.wikimedia.org/wiki/File:139_Bank_Street_Burlington_Vermont.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/139_Bank_Street_Burlington_Vermont.jpg/500px-139_Bank_Street_Burlington_Vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
- ],
- "A Single Pebble B": []
+ ]
 }

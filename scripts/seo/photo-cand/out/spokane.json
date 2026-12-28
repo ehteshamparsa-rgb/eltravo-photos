@@ -1,5 +1,5 @@
 {
- "The Flying Goat B": [
+ "The Flying Goat C": [
   {
    "title": "Property taxes by county.webp",
    "width": 1919,
@@ -10,17 +10,6 @@
    "desc": "Median property tax paid by county",
    "page": "https://commons.wikimedia.org/wiki/File:Property_taxes_by_county.webp",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Property_taxes_by_county.webp/500px-Property_taxes_by_county.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-  },
-  {
-   "title": "Sales tax by county.webp",
-   "width": 2808,
-   "height": 1771,
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "artist": "Wikideas1",
-   "desc": "Sales tax by county",
-   "page": "https://commons.wikimedia.org/wiki/File:Sales_tax_by_county.webp",
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Sales_tax_by_county.webp/500px-Sales_tax_by_county.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   {
    "title": "Overdose death rates in the United States.png",
@@ -43,6 +32,17 @@
    "desc": "SNAP recipients by County. Some County data is missing and is blank and the background gray.",
    "page": "https://commons.wikimedia.org/wiki/File:SNAP_recipients_by_County.png",
    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/SNAP_recipients_by_County.png/500px-SNAP_recipients_by_County.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "title": "Sales tax by county.webp",
+   "width": 2808,
+   "height": 1771,
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "artist": "Wikideas1",
+   "desc": "Sales tax by county",
+   "page": "https://commons.wikimedia.org/wiki/File:Sales_tax_by_county.webp",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Sales_tax_by_county.webp/500px-Sales_tax_by_county.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  ]
 }
