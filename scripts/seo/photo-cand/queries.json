@@ -1,68 +1,44 @@
 {
  "sarasota": {
-  "South Lido Key Beach Park B": "South Lido Beach Sarasota",
-  "Red Bug Slough Preserve B": "Red Bug Slough Preserve",
-  "Historic Spanish Point B": "Spanish Point Osprey Florida",
-  "Siesta Key Village B": "Siesta Key Ocean Boulevard"
+  "Red Bug Slough Preserve C": "Celery Fields Sarasota"
  },
  "little-rock": {
-  "One Eleven B": "Capital Hotel Little Rock",
-  "Junction Bridge B": "Junction Bridge Arkansas River"
+  "Junction Bridge C": "Junction Bridge Little Rock"
  },
  "oklahoma-city": {
-  "Stockyards City B": "Oklahoma National Stockyards",
-  "Bricktown Canal B": "Bricktown Canal Oklahoma City",
-  "Pearl's Oyster Bar B": "Classen Boulevard Oklahoma City",
-  "Tucker's Onion Burgers B": "Tower Theatre Oklahoma City"
+  "Stockyards City C": "Stockyards City Oklahoma",
+  "Tucker's Onion Burgers C": "Gold Dome Oklahoma City"
  },
  "tulsa": {
-  "Museum of Tulsa History B": "Travis Mansion Tulsa",
-  "Guthrie Green B": "Guthrie Green park Tulsa",
-  "Amelia's Wood Fired Cuisine B": "Brady Arts District Tulsa",
-  "Valkyrie B": "Tulsa Arts District",
-  "Blue Rose Cafe B": "River Parks Tulsa",
-  "Mexicali Border Cafe B": "Woody Guthrie Center",
-  "The Chalkboard Kitchen + Bar B": "Ambassador Hotel Tulsa"
+  "Museum of Tulsa History C": "Maple Ridge Tulsa",
+  "Guthrie Green C": "Category:Guthrie Green",
+  "Amelia's Wood Fired Cuisine C": "Brady District Tulsa",
+  "Valkyrie C": "Tulsa Main Street Brady",
+  "The Chalkboard Kitchen + Bar C": "Ambassador Hotel Tulsa Oklahoma"
  },
  "boulder": {
-  "License No. 1 B": "Hotel Boulderado",
-  "Southern Sun Pub & Brewery B": "South Boulder Colorado",
-  "Eben G. Fine Park and Boulder Creek B": "Boulder Creek Path Colorado",
-  "Mount Sanitas B": "Mount Sanitas Boulder",
-  "Rayback Collective B": "North Boulder Colorado",
-  "Avery Brewing Company B": "Avery Brewing",
-  "Wonderland Lake B": "Wonderland Lake Boulder",
-  "St Julien Hotel & Spa B": "St Julien Hotel Boulder"
+  "Wonderland Lake C": "Wonderland Lake Park Boulder",
+  "St Julien Hotel & Spa C": "St. Julien Hotel"
  },
  "reno": {
-  "Great Full Gardens B": "Midtown Reno",
-  "City Plaza and the BELIEVE sculpture B": "BELIEVE sculpture Reno",
-  "Louis' Basque Corner B": "Downtown Reno Fourth Street",
-  "Animal Ark Wildlife Sanctuary B": "Animal Ark Nevada"
+  "City Plaza and the BELIEVE sculpture C": "Believe sculpture",
+  "Animal Ark Wildlife Sanctuary C": "Animal Ark Wildlife Sanctuary"
  },
  "spokane": {
-  "The Flying Goat B": "Audubon Park Spokane"
+  "The Flying Goat C": "Audubon Park Spokane Washington"
  },
  "burlington": {
-  "Waterfront Park B": "Burlington Vermont boardwalk Lake Champlain",
-  "Burlington Farmers Market B": "Burlington Vermont farmers market",
-  "Great Harvest Bakery + Café B": "South End Burlington Vermont",
-  "Shelburne Farms B": "Shelburne Farms barn",
-  "Hen of the Wood B": "Cherry Street Burlington Vermont",
-  "Radio Bean B": "Winooski Avenue Burlington",
-  "Foam Brewers B": "Lake Street Burlington Vermont",
-  "A Single Pebble B": "Bank Street Burlington Vermont"
+  "Burlington Farmers Market C": "farmers market Vermont",
+  "Great Harvest Bakery + Café C": "Pine Street Burlington",
+  "Shelburne Farms C": "Category:Shelburne Farms",
+  "A Single Pebble C": "Bank Street Burlington"
  },
  "annapolis": {
-  "Middleton Tavern B": "Middleton Tavern Annapolis",
-  "Annapolis City Dock B": "Ego Alley Annapolis",
-  "Banneker-Douglass-Tubman Museum B": "Mount Moriah AME Church Annapolis",
-  "Luna Blu Ristorante Italiano B": "West Street Annapolis"
+  "Banneker-Douglass-Tubman Museum C": "Banneker-Douglass Museum"
  },
  "pensacola": {
-  "Palafox Pier B": "Plaza de Luna Pensacola",
-  "Global Grill B": "Plaza Ferdinand Pensacola",
-  "Joe Patti's Seafood B": "Pensacola fishing boats",
-  "Bayview Park B": "Bayou Texar Pensacola"
+  "Palafox Pier C": "Pensacola Bay sunset",
+  "Joe Patti's Seafood C": "Joe Patti's",
+  "Bayview Park C": "Bayview Park Pensacola"
  }
 }
