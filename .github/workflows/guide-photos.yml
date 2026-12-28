@@ -1,0 +1,28 @@
+# Downloads freely licensed guide photos listed in scripts/seo/photo-requests/*.json
+# from Wikimedia Commons, crops them to 3:2, writes <file>-640/960/1200.webp into
+# scripts/seo/img/<slug>/ and commits them back to the same branch.
+# Temporary public helper repo: runs on main and commits the photos back here.
+name: Guide photos
+on:
+  push:
+    branches: ["main"]
+    paths: ["scripts/seo/photo-requests/**"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save --no-package-lock sharp@0.33.5
+      - run: node scripts/fetch-guide-photos.mjs
+      - name: Commit photos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/seo/img
+          git diff --cached --quiet || git commit -m "Add guide photos from Wikimedia Commons"
+          git push
