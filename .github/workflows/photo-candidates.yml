@@ -1,0 +1,28 @@
+# Finds candidate Wikimedia Commons photos for scripts/seo/photo-cand/queries.json
+# and commits contact sheets and metadata to scripts/seo/photo-cand/out.
+# Temporary public helper repo: runs on main and commits the results back here.
+name: Photo candidates
+on:
+  push:
+    branches: ["main"]
+    paths: ["scripts/seo/photo-cand/queries.json", "scripts/seo/photo-cand/find.mjs"]
+permissions:
+  contents: write
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save --no-package-lock sharp@0.33.5
+      - run: node scripts/seo/photo-cand/find.mjs
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase -q || true
+          git add scripts/seo/photo-cand/out
+          git diff --cached --quiet || git commit -m "Add photo candidates"
+          git push
